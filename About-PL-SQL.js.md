@@ -1,4 +1,4 @@
-elcome to the PLSQL.js wiki! As in: April Fools!
+Welcome to the PLSQL.js wiki! As in: April Fools!
 
 “The first key advantage to PLSQL.js is that you don’t have to write those little squiggle thingies,” notes Steven Feuerstein, well-known author and trainer on Oracle PL/SQL, who designed the bulk of PLSQL.js. “We really didn’t see the point. Why not use regular English words and the kind of punctuation everyone already was used to, like underscores and dots? Why do we always have to change things?”
 
